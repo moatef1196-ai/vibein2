@@ -1,0 +1,8 @@
+{
+  "name": "React Minecraft Clone",
+  "description": "A simple 3D voxel builder using React Three Fiber",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
